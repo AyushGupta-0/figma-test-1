@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Compare VOYAGER and VOYAGER PLUS travel insurance plans and choose the right one.">
+  <title>Plan Option | Travel Insurance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1e3a5f',
+            'primary-dark': '#152a45',
+            accent: '#e85d04'
+          },
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="min-h-screen flex flex-col font-sans antialiased bg-gray-100">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header class="bg-primary text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4">
+      <div class="flex items-center justify-between">
+        <a href="index.html" class="back-to-quote flex items-center gap-2 text-white no-underline opacity-90 hover:opacity-100">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+          <span>Back</span>
+        </a>
+        <a href="index.html" class="text-white font-semibold text-lg no-underline">logoipsum</a>
+        <span class="w-16" aria-hidden="true"></span>
+      </div>
+      <nav class="mt-4 flex items-center gap-0" aria-label="Quote progress">
+        <div class="flex items-center">
+          <span class="flex items-center justify-center w-8 h-8 rounded-full bg-white/20 text-sm" aria-hidden="true">✓</span>
+          <span class="ml-2 text-sm text-white/90">Get Quote</span>
+        </div>
+        <div class="flex-1 h-0.5 mx-2 max-w-[60px] bg-white/30" aria-hidden="true"></div>
+        <div class="flex items-center">
+          <span class="flex items-center justify-center w-8 h-8 rounded-full bg-white text-primary" aria-hidden="true">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-2 3.5 2v-1.5L13 19v-5.5l8 2.5z"/></svg>
+          </span>
+          <span class="ml-2 text-sm font-medium text-white">Plan Option</span>
+        </div>
+        <div class="flex-1 h-0.5 mx-2 max-w-[60px] bg-white/20" aria-hidden="true"></div>
+        <div class="flex items-center">
+          <span class="flex items-center justify-center w-8 h-8 rounded-full bg-white/20 text-sm" aria-hidden="true">3</span>
+          <span class="ml-2 text-sm text-white/70">Travellers</span>
+        </div>
+        <div class="flex-1 h-0.5 mx-2 max-w-[60px] bg-white/20" aria-hidden="true"></div>
+        <div class="flex items-center">
+          <span class="flex items-center justify-center w-8 h-8 rounded-full bg-white/20 text-sm" aria-hidden="true">4</span>
+          <span class="ml-2 text-sm text-white/70">Payment</span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="flex-1 max-w-6xl mx-auto w-full px-4 sm:px-6 py-6 sm:py-8" tabindex="-1">
+    <section class="bg-white rounded-lg shadow-sm p-4 sm:p-6 mb-6 flex flex-wrap items-center justify-between gap-4">
+      <div class="flex flex-wrap gap-4 sm:gap-6 text-sm text-gray-700">
+        <span><strong>Destination(s):</strong> Australia</span>
+        <span><strong>Dates:</strong> 04/11/2025 – 13/11/2025</span>
+        <span><strong>Traveller Ages:</strong> 23</span>
+      </div>
+      <a href="index.html" class="edit-quote inline-flex items-center px-4 py-2 border-2 border-primary text-primary font-medium rounded-lg hover:bg-primary hover:text-white transition-colors no-underline">
+        Edit
+      </a>
+    </section>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8">
+      <!-- VOYAGER -->
+      <div class="bg-gray-100 rounded-xl overflow-hidden shadow-sm flex flex-col">
+        <div class="p-6 border-b border-gray-200">
+          <div class="flex items-start gap-4">
+            <span class="w-12 h-12 rounded-full bg-primary flex items-center justify-center text-white font-bold text-lg flex-shrink-0">D</span>
+            <div>
+              <h2 class="text-xl font-bold text-gray-900">VOYAGER</h2>
+              <p class="mt-1 text-gray-600">
+                <span class="line-through text-sm">From $17.37</span>
+                <span class="block text-2xl font-bold text-primary">$15.98</span>
+              </p>
+              <p class="text-xs text-gray-500 mt-0.5">Total Cost</p>
+              <p class="text-xs text-gray-500 mt-2">Policy benefits listed below, per traveller limits apply</p>
+            </div>
+          </div>
+        </div>
+        <div class="p-6 flex-1">
+          <div class="benefit-row">
+            <div class="benefit-name">
+              <span>Cancellation or trip interruption</span>
+              <button type="button" class="text-gray-400 hover:text-gray-600 w-4 h-4 rounded-full flex items-center justify-center" aria-label="More information">i</button>
+            </div>
+            <span class="benefit-value">$1,000</span>
+            <span class="w-24" aria-hidden="true"></span>
+          </div>
+          <div class="benefit-row">
+            <div class="benefit-name">
+              <span>Luggage and personal effects</span>
+              <button type="button" class="text-gray-400 hover:text-gray-600 w-4 h-4 rounded-full flex items-center justify-center" aria-label="More information">i</button>
+            </div>
+            <span class="benefit-value">$500</span>
+            <span class="w-24" aria-hidden="true"></span>
+          </div>
+          <div class="benefit-row">
+            <div class="benefit-name">
+              <span>Travel Delay</span>
+              <button type="button" class="text-gray-400 hover:text-gray-600 w-4 h-4 rounded-full flex items-center justify-center" aria-label="More information">i</button>
+            </div>
+            <span class="benefit-value not-available">not available</span>
+            <span class="w-24" aria-hidden="true"></span>
+          </div>
+          <div class="benefit-row">
+            <div class="benefit-name">
+              <span>Personal Liability</span>
+              <button type="button" class="text-gray-400 hover:text-gray-600 w-4 h-4 rounded-full flex items-center justify-center" aria-label="More information">i</button>
+            </div>
+            <span class="benefit-value not-available">not available</span>
+            <span class="w-24" aria-hidden="true"></span>
+          </div>
+          <p class="font-semibold text-gray-800 mt-4 mb-2">Optional Cover</p>
+          <div class="benefit-row">
+            <div class="benefit-name">
+              <span>Rental Vehicle Excess</span>
+              <button type="button" class="text-gray-400 hover:text-gray-600 w-4 h-4 rounded-full flex items-center justify-center" aria-label="More information">i</button>
+            </div>
+            <span class="benefit-value not-available">not available</span>
+            <span class="w-24" aria-hidden="true"></span>
+          </div>
+          <a href="#all-benefits" class="inline-block mt-4 text-primary font-medium text-sm no-underline hover:underline">Show All Benefits</a>
+        </div>
+        <div class="p-6 pt-0">
+          <button type="button" class="choose-plan-btn w-full py-3.5 px-6 rounded-lg bg-primary text-white font-semibold hover:bg-primary-dark focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 transition-colors">
+            CHOOSE PLAN
+          </button>
+          <a href="#policy-voyager" class="block mt-2 text-center text-primary text-sm no-underline hover:underline">View Policy Information</a>
+        </div>
+      </div>
+
+      <!-- VOYAGER PLUS -->
+      <div class="bg-white rounded-xl overflow-hidden shadow-md border border-orange-200 flex flex-col">
+        <div class="p-6 border-b border-gray-200">
+          <div class="flex items-start gap-4">
+            <span class="w-12 h-12 rounded-full bg-orange-500 flex items-center justify-center text-white font-bold text-lg flex-shrink-0">D</span>
+            <div>
+              <h2 class="text-xl font-bold text-gray-900">VOYAGER PLUS</h2>
+              <p class="mt-1 text-gray-600">
+                <span class="line-through text-sm">From $44.94</span>
+                <span class="block text-2xl font-bold text-orange-500">$41.34</span>
+              </p>
+              <p class="text-xs text-gray-500 mt-0.5">Total Cost</p>
+              <p class="text-xs text-gray-500 mt-2">Policy benefits listed below, per traveller limits apply</p>
+            </div>
+          </div>
+        </div>
+        <div class="p-6 flex-1">
+          <div class="benefit-row">
+            <div class="benefit-name">
+              <span>Cancellation or trip interruption</span>
+              <button type="button" class="text-gray-400 hover:text-gray-600 w-4 h-4 rounded-full flex items-center justify-center" aria-label="More information">i</button>
+            </div>
+            <span class="benefit-value w-24" aria-hidden="true"></span>
+            <span class="benefit-value">$4,000</span>
+            <button type="button" class="text-gray-500 ml-1" aria-label="Options"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></button>
+          </div>
+          <div class="benefit-row">
+            <div class="benefit-name">
+              <span>Luggage and personal effects</span>
+              <button type="button" class="text-gray-400 hover:text-gray-600 w-4 h-4 rounded-full flex items-center justify-center" aria-label="More information">i</button>
+            </div>
+            <span class="benefit-value w-24" aria-hidden="true"></span>
+            <span class="benefit-value">$1,000</span>
+            <button type="button" class="text-gray-500 ml-1" aria-label="Options"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></button>
+          </div>
+          <div class="benefit-row">
+            <div class="benefit-name">
+              <span>Travel Delay</span>
+              <button type="button" class="text-gray-400 hover:text-gray-600 w-4 h-4 rounded-full flex items-center justify-center" aria-label="More information">i</button>
+            </div>
+            <span class="benefit-value w-24" aria-hidden="true"></span>
+            <span class="benefit-value">$1,000</span>
+            <span class="w-6" aria-hidden="true"></span>
+          </div>
+          <div class="benefit-row">
+            <div class="benefit-name">
+              <span>Personal Liability</span>
+              <button type="button" class="text-gray-400 hover:text-gray-600 w-4 h-4 rounded-full flex items-center justify-center" aria-label="More information">i</button>
+            </div>
+            <span class="benefit-value w-24" aria-hidden="true"></span>
+            <span class="benefit-value">$2,500,000</span>
+            <span class="w-6" aria-hidden="true"></span>
+          </div>
+          <p class="font-semibold text-gray-800 mt-4 mb-2">Optional Cover</p>
+          <div class="benefit-row">
+            <div class="benefit-name">
+              <span>Rental Vehicle Excess</span>
+              <button type="button" class="text-gray-400 hover:text-gray-600 w-4 h-4 rounded-full flex items-center justify-center" aria-label="More information">i</button>
+            </div>
+            <span class="benefit-value w-24" aria-hidden="true"></span>
+            <span class="benefit-value">Not Selected</span>
+            <button type="button" class="text-gray-500 ml-1" aria-label="Options"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></button>
+          </div>
+          <a href="#all-benefits" class="inline-block mt-4 text-primary font-medium text-sm no-underline hover:underline">Show All Benefits</a>
+        </div>
+        <div class="p-6 pt-0">
+          <button type="button" class="choose-plan-btn w-full py-3.5 px-6 rounded-lg bg-orange-500 text-white font-semibold hover:bg-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:ring-offset-2 transition-colors">
+            CHOOSE PLAN
+          </button>
+          <a href="#policy-voyager-plus" class="block mt-2 text-center text-primary text-sm no-underline hover:underline">View Policy Information</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-primary text-white mt-auto">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
+      <span>©2025 Logo Ipsum. All Rights Reserved.</span>
+      <div class="flex gap-4">
+        <a href="#privacy" class="text-white no-underline hover:underline">Privacy Policy</a>
+        <span aria-hidden="true">|</span>
+        <a href="#terms" class="text-white no-underline hover:underline">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

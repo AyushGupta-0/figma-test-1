@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get a travel insurance quote. Choose your destinations, dates and traveller details.">
+  <title>Get a Quote | Travel Insurance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1920">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1e3a5f',
+            'primary-dark': '#152a45',
+            accent: '#e85d04'
+          },
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="min-h-screen flex flex-col font-sans antialiased">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header class="bg-white border-b border-gray-200 sticky top-0 z-40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex items-center justify-between h-14">
+      <a href="index.html" class="flex items-center gap-2 text-gray-900 font-medium no-underline">
+        <span class="w-8 h-8 bg-gray-800 rounded flex-shrink-0" aria-hidden="true"></span>
+        <span>logoipsum</span>
+      </a>
+      <nav class="flex items-center gap-6" aria-label="Main navigation">
+        <div class="relative group">
+          <button type="button" class="text-gray-800 font-medium flex items-center gap-1 py-2" aria-expanded="false" aria-haspopup="true">
+            Travel Insurance
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+        </div>
+        <a href="#emergency" class="text-gray-800 font-medium no-underline">Emergency Assistance</a>
+        <div class="relative group">
+          <button type="button" class="text-gray-800 font-medium flex items-center gap-1 py-2" aria-expanded="false" aria-haspopup="true">
+            Customer Service
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="flex-1 relative" tabindex="-1">
+    <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1920')] bg-cover bg-center" aria-hidden="true"></div>
+    <div class="absolute inset-0 bg-black/20" aria-hidden="true"></div>
+
+    <div class="relative max-w-2xl mx-auto px-4 py-10 sm:py-14">
+      <div class="text-center mb-8">
+        <p class="text-sm sm:text-base text-gray-500 uppercase tracking-wide mb-1">Breaking the limits of traditional travel insurance</p>
+        <h1 class="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900">Find the Right Plan for You</h1>
+      </div>
+
+      <div class="bg-white rounded-xl shadow-xl p-6 sm:p-8">
+        <form id="get-quote-form" action="plan-option.html" method="get" novalidate>
+          <div class="flex rounded-lg overflow-hidden border border-gray-300 mb-4">
+            <button type="button" data-trip="single" class="flex-1 py-3 px-4 text-sm font-medium bg-white text-gray-800 border-r border-gray-300">
+              Single Trip
+            </button>
+            <button type="button" data-trip="multi" class="flex-1 py-3 px-4 text-sm font-medium bg-orange-500 text-white">
+              Multi Trip
+            </button>
+          </div>
+
+          <div class="mb-4">
+            <label for="destinations-input" class="block text-sm font-medium text-gray-700 mb-1">Where are you travelling?</label>
+            <div class="destinations-dropdown relative">
+              <div class="destinations-input-wrap">
+                <input type="text" id="destinations-input" class="destinations-input border border-gray-300 rounded-lg py-2.5 px-3 w-full text-gray-900 placeholder-gray-500" placeholder="Type or choose your destinations" autocomplete="off" aria-label="Type or choose your destinations">
+                <span class="destinations-arrow text-gray-500 pointer-events-none" aria-hidden="true">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                </span>
+              </div>
+              <div class="destinations-panel" role="listbox" aria-label="Destinations"></div>
+              <div class="destinations-chips" aria-live="polite"></div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
+            <div>
+              <label for="leave-date" class="block text-sm font-medium text-gray-700 mb-1">When do you leave?</label>
+              <input type="text" id="leave-date" name="leave" class="w-full border border-gray-300 rounded-lg py-2.5 px-3 text-gray-900 placeholder-gray-500" placeholder="DD/MM/YYYY" inputmode="numeric">
+            </div>
+            <div>
+              <label for="return-date" class="block text-sm font-medium text-gray-700 mb-1">When do you return?</label>
+              <input type="text" id="return-date" name="return" class="w-full border border-gray-300 rounded-lg py-2.5 px-3 text-gray-900 placeholder-gray-500" placeholder="DD/MM/YYYY" inputmode="numeric">
+            </div>
+          </div>
+
+          <div class="mb-4">
+            <label for="traveller-age" class="block text-sm font-medium text-gray-700 mb-1">Current age of all Travellers?</label>
+            <div class="traveller-age-wrap flex gap-2">
+              <input type="number" id="traveller-age" name="age" min="1" max="99" value="1" class="flex-1 max-w-[100px] border border-gray-300 rounded-lg py-2.5 px-3 text-gray-900">
+              <button type="button" class="traveller-age-plus w-10 h-10 flex items-center justify-center rounded-lg bg-orange-500 text-white font-medium hover:bg-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:ring-offset-2" aria-label="Add traveller">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="mb-6">
+            <label for="promo-code" class="block text-sm font-medium text-gray-700 mb-1">Promo Code</label>
+            <input type="text" id="promo-code" name="promo" class="w-full border border-gray-300 rounded-lg py-2.5 px-3 text-gray-900 placeholder-gray-500" placeholder="Optional">
+          </div>
+
+          <button type="submit" class="w-full py-3.5 px-6 rounded-lg bg-orange-500 text-white font-semibold text-base hover:bg-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:ring-offset-2 transition-colors">
+            GET A QUOTE
+          </button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/destinations-dropdown.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

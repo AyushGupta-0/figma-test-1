@@ -1,0 +1,220 @@
+/* Travel Insurance – shared styles */
+:root {
+  --color-primary: #1e3a5f;
+  --color-primary-dark: #152a45;
+  --color-accent: #e85d04;
+  --color-accent-hover: #d35400;
+  --color-text: #2d3748;
+  --color-text-muted: #718096;
+  --color-border: #e2e8f0;
+  --color-bg-muted: #f7fafc;
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--color-text);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 0.5rem;
+  z-index: 100;
+  padding: 0.5rem 1rem;
+  background: var(--color-primary);
+  color: #fff;
+  font-weight: 500;
+  text-decoration: none;
+  border-radius: 0.25rem;
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 0.5rem;
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* Destinations dropdown */
+.destinations-wrapper {
+  position: relative;
+}
+
+.destinations-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.destinations-input-wrap input {
+  width: 100%;
+  padding-right: 2.5rem;
+}
+
+.destinations-arrow {
+  position: absolute;
+  right: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  transition: transform 0.2s ease;
+}
+
+.destinations-dropdown.open .destinations-arrow {
+  transform: translateY(-50%) rotate(180deg);
+}
+
+.destinations-panel {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  margin-top: 0.25rem;
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: 0.5rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  max-height: 280px;
+  overflow-y: auto;
+  z-index: 50;
+  display: none;
+}
+
+.destinations-dropdown.open .destinations-panel {
+  display: block;
+}
+
+.destinations-panel section {
+  padding: 0.5rem 0;
+}
+
+.destinations-panel .section-title {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.25rem 1rem;
+}
+
+.destinations-panel button.option {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 0.5rem 1rem;
+  border: none;
+  background: none;
+  font-size: 0.9375rem;
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.destinations-panel button.option:hover,
+.destinations-panel button.option:focus,
+.destinations-panel button.option[aria-selected="true"] {
+  background: var(--color-bg-muted);
+  outline: none;
+}
+
+.destinations-empty {
+  padding: 1.5rem 1rem;
+  text-align: center;
+  color: var(--color-text-muted);
+}
+
+.destinations-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.destinations-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.6rem;
+  background: var(--color-primary);
+  color: #fff;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  border: none;
+  cursor: pointer;
+}
+
+.destinations-chip:hover {
+  background: var(--color-primary-dark);
+}
+
+.destinations-chip-remove {
+  background: none;
+  border: none;
+  color: inherit;
+  padding: 0 0.15rem;
+  cursor: pointer;
+  font-size: 1rem;
+  line-height: 1;
+  opacity: 0.9;
+}
+
+/* Plan option page – benefit rows */
+.benefit-row {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 1rem;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.benefit-row:last-child {
+  border-bottom: none;
+}
+
+.benefit-name {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.benefit-value {
+  text-align: center;
+  min-width: 6rem;
+}
+
+.benefit-value.not-available {
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+}
+
+/* Focus visible for accessibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+[tabindex="0"]:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* Reduce motion */
+@media (prefers-reduced-motion: reduce) {
+  .destinations-arrow {
+    transition: none;
+  }
+}
